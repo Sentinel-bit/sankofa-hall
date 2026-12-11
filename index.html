@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sankofa Hall</title>
+<meta name="description" content="A walkthrough gallery of Ghanaian cloth, symbols, places and craft.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="css/app.css">
+</head><body class="gallery">
+<a class="button skip" href="text-tour.html">Skip to the text-only tour</a>
+<div id="stage" tabindex="0" role="application" aria-label="3D gallery. Arrow keys walk, Q and E turn, Enter reads the exhibit in front of you, Escape closes. The Catalogue button lists everything."></div>
+<div id="fade"></div>
+<header id="brand" class="hud card"><h1 id="title">Sankofa Hall</h1><p id="tagline"></p><p id="count"></p><div class="stripe"><i></i><i></i><i></i></div></header>
+<nav id="tools" class="hud" aria-label="Gallery controls"><button id="bTour">Guided tour</button><button id="bCat">Catalogue</button><button id="bSound" aria-pressed="false">Sound: off</button><button id="bNarr" aria-pressed="false">Audio guide: off</button><button id="bAccess">Accessibility</button><a class="button" href="text-tour.html">Text tour</a><button id="bVR" hidden>Enter VR</button><button id="bLook">Mouse look</button></nav>
+<div id="draftNote" class="card" hidden>Previewing your unpublished draft</div>
+<div id="room" class="hud card"></div>
+<div id="help" class="hud card"><b>↑ ↓</b> walk · <b>← →</b> step sideways (WASD too) · <b>Shift</b> faster<br><b>Drag</b> to look · <b>Q E</b> turn · <b>L</b> mouse look<br><b>Click</b> or <b>Enter</b>: read or talk · <b>Esc</b> close</div>
+<canvas id="map" class="hud card" width="104" height="210" role="img" aria-label="Floor map"></canvas>
+<div id="story" class="hud card" hidden><b id="sTitle"></b><p id="sText"></p><div class="row"><button id="sOpen">Read the story</button><button id="sPlay">Listen</button></div></div>
+<div id="tourbar" class="hud card" hidden><p id="tText"></p><div class="row"><button id="tFollow" aria-pressed="true">Auto-follow: on</button><span><button id="tNext">Next stop</button> <button id="tEnd">End tour</button></span></div></div>
+<div id="bottom"><div id="captions" aria-hidden="true" hidden></div></div>
+<div id="sr" class="sr" aria-live="polite"></div>
+<div id="pad"><span></span><button data-k="ArrowUp" aria-label="Walk forward">↑</button><span></span><button data-k="ArrowLeft" aria-label="Step left">←</button><button data-k="ArrowDown" aria-label="Walk back">↓</button><button data-k="ArrowRight" aria-label="Step right">→</button></div>
+<div id="cross" hidden></div><div id="tip" class="card" hidden></div>
+<aside id="info" class="drawer" hidden aria-labelledby="iTitle"><div class="row"><span><button id="bPrev">Previous</button> <button id="bNext">Next</button></span><button data-close>Close</button></div><h2 id="iTitle" tabindex="-1"></h2><p class="meta" id="iMeta"></p><p id="iBody"></p><h3 id="iLookH">Look closely</h3><p id="iLook"></p><p id="iCredit" class="meta"></p><button id="iPlay">Listen to this story</button></aside>
+<aside id="cat" class="drawer" hidden aria-label="Catalogue"><div class="row"><b>Pick one to walk to it</b><button data-close>Close</button></div><h3>Exhibits</h3><div id="list" class="list"></div><h3>People</h3><div id="folk" class="list"></div></aside>
+<aside id="visitorInfo" class="drawer" hidden aria-labelledby="vTitle"><div class="row"><b id="vRole"></b><button data-close>Close</button></div><h2 id="vTitle" tabindex="-1"></h2><p id="vBody" aria-live="polite"></p><h3>Ask</h3><div class="row" id="vAsks"></div></aside>
+<aside id="access" class="drawer" hidden aria-labelledby="aTitle"><div class="row"><span></span><button data-close>Close</button></div><h2 id="aTitle" tabindex="-1">Accessibility and display</h2><div id="aForm"></div><h3>Graphics</h3><div id="aGraphics"></div><p class="meta">Viewing statistics stay in this browser unless the museum has switched on collection to its own server. No names or personal details are recorded.</p></aside>
+<div id="veil"><div id="welcome" class="card"><p id="wTag"></p><h2 id="wGreet">Akwaaba</h2><p id="wText" role="status">Opening the gallery…</p><progress id="load" max="100" value="3" aria-label="Loading"></progress><div class="row" id="wBtns" hidden><button id="bEnter" class="primary">Enter with sound</button><button id="bQuiet">Enter quietly</button><button id="bWTour">Take the guided tour</button></div><div class="row"><a class="button" href="text-tour.html">Text-only tour</a><button id="wAccess" hidden>Accessibility</button></div></div></div>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+<script src="js/boot.js"></script>
+<script type="module" src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,41 @@
+{
+ "title": "Sankofa Hall",
+ "tagline": "GHANA · CULTURE · CRAFT · MEMORY",
+ "greeting": "Akwaaba",
+ "plaque": "Computer Graphics Group 1",
+ "rooms": [
+  {
+   "id": "entrance",
+   "name": "Entrance Court",
+   "light": "#ffd7a0"
+  },
+  {
+   "id": "cloth",
+   "name": "Cloth and Symbols",
+   "light": "#ffc277"
+  },
+  {
+   "id": "craft",
+   "name": "Craft and Market",
+   "light": "#ffcf94"
+  },
+  {
+   "id": "coast",
+   "name": "Coast and Savannah",
+   "light": "#ffb36b"
+  },
+  {
+   "id": "water",
+   "name": "Water and Forest",
+   "light": "#d4e6c4"
+  },
+  {
+   "id": "independence",
+   "name": "Independence Room",
+   "light": "#ffe3b8"
+  }
+ ],
+ "analytics": {
+  "sendToServer": false
+ }
+}

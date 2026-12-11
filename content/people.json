@@ -1,0 +1,63 @@
+{
+ "guide": {
+  "name": "Akosua",
+  "model": "guide",
+  "sex": "f",
+  "greeting": "Akwaaba! Welcome to Sankofa Hall. I am Akosua. I can show you around."
+ },
+ "visitors": [
+  {
+   "name": "Isabella Amo",
+   "model": "isabella",
+   "sex": "f",
+   "bio": "I love the colours and weaving patterns in the Kente display."
+  },
+  {
+   "name": "Emmanuel",
+   "model": "emmanuel",
+   "sex": "m",
+   "bio": "I am especially interested in the stories behind the Adinkra symbols."
+  },
+  {
+   "name": "Marnim Andre",
+   "model": "marnim",
+   "sex": "m",
+   "bio": "The traditional objects and craftsmanship are my favourite part of the hall."
+  },
+  {
+   "name": "Koomson Kingsley",
+   "model": "koomson",
+   "sex": "m",
+   "bio": "I enjoy learning how Ghanaian art connects history, identity and everyday life."
+  },
+  {
+   "name": "Drey",
+   "model": "drey",
+   "sex": "m",
+   "bio": "I am taking photos of the details and textures that make each piece unique."
+  },
+  {
+   "name": "Junior",
+   "model": "junior",
+   "sex": "m",
+   "bio": "I like the paintings of Ghanaian places and the stories they tell."
+  },
+  {
+   "name": "Farihan",
+   "model": "farihan",
+   "sex": "m",
+   "bio": "I am exploring the symbols and looking for the meanings behind each design."
+  }
+ ],
+ "lines": [
+  "Look at that weave.",
+  "I never knew that story.",
+  "My grandmother had one of these.",
+  "Have you seen the black star?",
+  "The colours are so rich.",
+  "Let us read the label.",
+  "That symbol means a lot.",
+  "Which one is your favourite?",
+  "The detail here is lovely."
+ ]
+}

@@ -1,0 +1,260 @@
+[
+ {
+  "id": "adinkrahene",
+  "title": "Adinkrahene",
+  "type": "painting",
+  "room": "cloth",
+  "placement": "wall",
+  "meta": "Adinkra symbol · shown on historical cloth",
+  "story": "Adinkra symbols come from the Akan and are stamped on cloth with carved calabash stamps. Adinkrahene, the chief of the Adinkra symbols, stands for greatness, charisma and leadership.",
+  "look": "Three rings share one centre. The red point is this painting’s own addition.",
+  "width": 2,
+  "height": 2.4,
+  "drawing": "adinkrahene",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Adinkra_cloth.JPG",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:Adinkra_cloth.JPG"
+  }
+ },
+ {
+  "id": "kente",
+  "title": "Kente Weave",
+  "type": "painting",
+  "room": "cloth",
+  "placement": "wall",
+  "meta": "Painting · after the woven cloth of the Asante and Ewe",
+  "story": "Kente is woven in narrow strips on a loom, and the strips are then sewn edge to edge into a full cloth. Bonwire in the Ashanti Region is one of its best known weaving towns. Colours and pattern names carry meaning, so a cloth can be chosen for what it says.",
+  "look": "The squares alternate between upright warp bars and stepped weft blocks, the rhythm that gives strip cloth its checkerboard pulse.",
+  "width": 2.3,
+  "height": 2.3,
+  "drawing": "kente",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Kentecloth.jpg",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:Kentecloth.jpg"
+  }
+ },
+ {
+  "id": "stool",
+  "title": "Asante-style Stool",
+  "type": "artefact",
+  "room": "cloth",
+  "placement": "wall",
+  "meta": "Object · carved wood",
+  "story": "Among the Akan, a stool is closely tied to its owner’s identity, and stools of leaders carry the memory of an office. This is a generic household form. It does not depict the sacred Golden Stool.",
+  "look": "A curved seat rests on a central column and four corner posts above a flat base.",
+  "preset": "stool",
+  "model": "assets/artefacts/stool.glb",
+  "fit": false
+ },
+ {
+  "id": "drum",
+  "title": "Atumpan Drums",
+  "type": "artefact",
+  "room": "cloth",
+  "placement": "wall",
+  "meta": "Object · talking drums",
+  "story": "Atumpan are played as a pair, one lower and one higher in pitch. Skilled drummers follow the tones of Twi speech to sound out names, proverbs and announcements.",
+  "look": "Pegs around each head hold the skin under tension.",
+  "preset": "drum",
+  "model": "assets/artefacts/drum.glb",
+  "fit": false
+ },
+ {
+  "id": "dwennimmen",
+  "title": "Dwennimmen",
+  "type": "painting",
+  "room": "entrance",
+  "placement": "entrance",
+  "meta": "Adinkra symbol · shown in historical cloth context",
+  "story": "Dwennimmen means ram’s horns. It pairs strength with humility: the ram fights fiercely but also submits when it should.",
+  "look": "Four curled horns push out from a shared centre.",
+  "width": 2,
+  "height": 2.4,
+  "drawing": "dwennimmen",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Adinkra_cloth.JPG",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:Adinkra_cloth.JPG"
+  },
+  "crop": [
+   0.5,
+   0.9,
+   0.85
+  ]
+ },
+ {
+  "id": "sankofa",
+  "title": "Sankofa",
+  "type": "painting",
+  "room": "craft",
+  "placement": "wall",
+  "meta": "Adinkra symbol · shown in historical cloth context",
+  "story": "Sankofa is linked to the Twi proverb that it is not wrong to go back for what you have forgotten. It asks us to learn from the past while moving forward. The symbol also appears as a bird turning its head backwards.",
+  "look": "Both halves mirror each other and curl inward, returning to where they began. This hall takes its name from the idea.",
+  "width": 2,
+  "height": 2.4,
+  "drawing": "sankofa",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Adinkra_cloth.JPG",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:Adinkra_cloth.JPG"
+  },
+  "crop": [
+   0.6,
+   0.1,
+   0.15
+  ]
+ },
+ {
+  "id": "market",
+  "title": "Makola Market",
+  "type": "painting",
+  "room": "craft",
+  "placement": "wall",
+  "meta": "Photograph · textile stall at Makola Market, Accra",
+  "story": "Makola Market is one of Accra’s best-known trading centres. This photograph shows a trader and colourful fabrics on display at the market.",
+  "look": "The stacked fabrics show the range of colours and patterns sold by traders.",
+  "width": 2.3,
+  "height": 2.3,
+  "drawing": "market",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/A_trader_at_Makola_Market.jpg",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:A_trader_at_Makola_Market.jpg"
+  }
+ },
+ {
+  "id": "akuaba",
+  "title": "Akua’ba Figure",
+  "type": "artefact",
+  "room": "craft",
+  "placement": "wall",
+  "meta": "Object · Asante carving",
+  "story": "Akua’ba figures are associated with hopes for children. The name recalls a woman called Akua who, in the story, carried such a figure and later bore a daughter.",
+  "look": "The wide, flat, round head and ringed neck reflect an ideal of beauty.",
+  "preset": "akuaba",
+  "model": "assets/artefacts/akuaba.glb",
+  "fit": false
+ },
+ {
+  "id": "beads",
+  "title": "Krobo Beads",
+  "type": "artefact",
+  "room": "craft",
+  "placement": "wall",
+  "meta": "Object · powder-glass beads",
+  "story": "Krobo bead makers in the Eastern Region grind recycled glass, fill clay moulds with the powder and fire them. The beads are worn at ceremonies, including Dipo rites.",
+  "look": "Each strand here repeats its own colour sequence.",
+  "preset": "beads",
+  "model": "assets/artefacts/beads.glb",
+  "fit": false
+ },
+ {
+  "id": "canoes",
+  "title": "Canoes at Dusk",
+  "type": "painting",
+  "room": "coast",
+  "placement": "wall",
+  "meta": "Painting · the Central Region coast",
+  "story": "Painted wooden canoes with bright flags line fishing harbours such as Elmina and Cape Coast. The coast’s old forts are also memorials to the transatlantic slave trade.",
+  "look": "The fort on the left is a dark shape behind the colour of the working boats.",
+  "width": 2.8,
+  "height": 2.1,
+  "drawing": "canoes",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Canoes_at_the_shore.jpg/1280px-Canoes_at_the_shore.jpg",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:Canoes_at_the_shore.jpg"
+  }
+ },
+ {
+  "id": "larabanga",
+  "title": "Larabanga Mosque",
+  "type": "painting",
+  "room": "coast",
+  "placement": "wall",
+  "meta": "Painting · Savannah Region",
+  "story": "The whitewashed earthen mosque at Larabanga is built in the Sudano-Sahelian style and is among the oldest mosques in West Africa. Local tradition dates it to the fifteenth century.",
+  "look": "Timber beams stick out of the towers. They brace the walls and serve as footholds during replastering.",
+  "width": 2.8,
+  "height": 2.1,
+  "drawing": "larabanga",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Larabanga.jpg/960px-Larabanga.jpg",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:Larabanga.jpg"
+  }
+ },
+ {
+  "id": "basket",
+  "title": "Bolga Basket",
+  "type": "artefact",
+  "room": "coast",
+  "placement": "wall",
+  "meta": "Object · woven grass",
+  "story": "Weavers around Bolgatanga in the Upper East Region twist and dye grass into sturdy round baskets, often finished with a leather-wrapped handle.",
+  "look": "Bands of dye circle the belly of the basket.",
+  "preset": "basket",
+  "model": "assets/artefacts/basket.glb",
+  "fit": false
+ },
+ {
+  "id": "fish",
+  "title": "Fish Coffin Model",
+  "type": "artefact",
+  "room": "coast",
+  "placement": "wall",
+  "meta": "Object · Ga figurative coffin, miniature",
+  "story": "Ga carpenters in Greater Accra make abebuu adekai, or proverb coffins, shaped to reflect a person’s work or standing. A fish might honour a fisher. Seth Kane Kwei’s workshop helped make the art widely known.",
+  "look": "The seam along the side marks where the lid lifts.",
+  "preset": "fish",
+  "model": "assets/artefacts/fish.glb",
+  "fit": false
+ },
+ {
+  "id": "nzulezu",
+  "title": "Nzulezu",
+  "type": "painting",
+  "room": "water",
+  "placement": "wall",
+  "meta": "Painting · Western Region",
+  "story": "Nzulezu is a village built on stilts over Lake Amansuri. Visitors usually reach it by canoe through the surrounding wetland.",
+  "look": "A raised boardwalk ties the houses together above the water.",
+  "width": 2.8,
+  "height": 2.1,
+  "drawing": "nzulezu"
+ },
+ {
+  "id": "kakum",
+  "title": "Kakum Canopy",
+  "type": "painting",
+  "room": "water",
+  "placement": "wall",
+  "meta": "Painting · Kakum National Park",
+  "story": "The rope walkway at Kakum, opened in the 1990s, carries visitors high among the treetops of a protected rainforest in the Central Region.",
+  "look": "The ropes narrow toward the middle distance, pulling your eye into the leaves.",
+  "width": 2.8,
+  "height": 2.1,
+  "drawing": "kakum",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/National_canopy_walkway_at_kakum.jpg/960px-National_canopy_walkway_at_kakum.jpg",
+  "credit": {
+   "label": "Wikimedia Commons (check licence)",
+   "url": "https://commons.wikimedia.org/wiki/File:National_canopy_walkway_at_kakum.jpg"
+  }
+ },
+ {
+  "id": "blackstar",
+  "title": "The Black Star",
+  "type": "painting",
+  "room": "independence",
+  "placement": "centrepiece",
+  "meta": "Centrepiece · the national flag",
+  "story": "Ghana became independent on 6 March 1957. The flag was designed by Theodosia Okoh: red for those who struggled for independence, gold for mineral wealth, green for forests and natural riches, and the black star for African freedom.",
+  "look": "The star sits wholly inside the gold band.",
+  "width": 5.1,
+  "height": 3.2,
+  "drawing": "blackstar"
+ }
+]

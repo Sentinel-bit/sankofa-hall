@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Visitor analytics · Sankofa Hall</title>
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<main class="page">
+<header><h1>Time spent with exhibits</h1><p id="note" role="status">Loading…</p>
+<nav class="nav" aria-label="Pages"><a class="button" href="index.html">3D gallery</a><a class="button" href="editor.html">Content editor</a></nav></header>
+<div class="panel row"><label>Data from <select id="source"><option value="local">This browser</option></select></label><label>Visit type <select id="mode"><option value="">All</option><option value="desktop">Desktop</option><option value="touch">Phone or tablet</option><option value="vr">VR headset</option><option value="text">Text tour</option></select></label>
+<span><button id="csv">Download table (CSV)</button> <button id="json">Download visits (JSON)</button> <button id="clear">Clear this browser’s data</button></span></div>
+<div id="confirm" class="panel row" hidden><b>Delete all statistics stored in this browser?</b><span><button id="yes" class="primary">Delete</button> <button id="no">Keep</button></span></div>
+<div class="stats" id="stats"></div>
+<section class="panel" aria-labelledby="cH"><h2 id="cH">Time looked at, per exhibit</h2><div class="bars" id="bars"></div></section>
+<section class="panel" aria-labelledby="tH"><h2 id="tH">Details</h2><div class="scroll"><table><thead><tr><th scope="col">Exhibit</th><th scope="col" class="num">Total time</th><th scope="col" class="num">Visits that stopped here</th><th scope="col" class="num">Average per visit</th><th scope="col" class="num">Looks of 2 s or more</th><th scope="col" class="num">Story opened</th><th scope="col" class="num">Listened</th><th scope="col" class="num">Tour presentations</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><h2>What is counted</h2><p>While someone is near and facing an exhibit, reading its story or following the tour to it, the seconds are added to that exhibit. Counting pauses when the tab is hidden or after 90 seconds without input. No names, locations or device identifiers are recorded, and anyone can switch recording off under Accessibility.</p><p>By default the numbers stay in each visitor’s own browser. To gather them from several devices, switch on “collect to this server” in the content editor and run the gallery with <code>serve.py</code>.</p></section>
+</main>
+<script type="module" src="js/pages/analytics.js"></script>
+</body></html>

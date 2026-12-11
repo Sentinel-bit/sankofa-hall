@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Text tour · Sankofa Hall</title>
+<link rel="icon" href="assets/icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+</head><body>
+<a class="button skip" href="#tour">Skip to the exhibits</a>
+<main class="page narrow">
+<header><p id="tagline"></p><h1 id="title">Text tour</h1><p id="intro" role="status">Opening the text tour…</p>
+<nav class="nav" aria-label="Pages"><a class="button" id="back" href="index.html">3D gallery</a></nav></header>
+<details class="panel"><summary><b>Accessibility and display</b></summary><div id="aForm"></div></details>
+<nav class="panel" aria-labelledby="cHead"><h2 id="cHead">Contents</h2><ol id="contents"></ol></nav>
+<div id="tour" tabindex="-1"></div>
+<p id="caption" class="panel" role="status" hidden></p>
+</main>
+<script type="module" src="js/pages/text-tour.js"></script>
+</body></html>

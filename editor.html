@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Content editor · Sankofa Hall</title>
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<main class="page">
+<header><h1>Content editor</h1><p>Add and change exhibits, rooms and people. Your work is kept as a draft in this browser until you publish it.</p>
+<nav class="nav" aria-label="Pages"><a class="button" href="index.html">3D gallery</a><a class="button" href="analytics.html">Analytics</a></nav></header>
+<div class="panel">
+<div class="row"><span><button id="publish" class="primary" disabled>Publish</button> <a class="button" id="preview" href="index.html?draft" target="_blank" rel="noopener">Preview draft in 3D</a> <a class="button" href="text-tour.html?draft" target="_blank" rel="noopener">Preview as text</a></span>
+<span><button id="export">Download backup</button> <button id="import">Restore backup</button> <button id="discard">Discard draft</button><input id="file" type="file" accept="application/json,.json" hidden></span></div>
+<p class="status" id="status" role="status">Loading…</p>
+<div id="confirm" class="row" hidden><b id="cText"></b><span><button id="cYes" class="primary">Yes</button> <button id="cNo">Cancel</button></span></div>
+</div>
+<nav class="nav" id="tabs" aria-label="What to edit"></nav>
+<div class="editor"><div class="panel"><div class="list" id="list"></div></div><div class="panel"><div class="form" id="form"></div></div></div>
+</main>
+<script type="module" src="js/pages/editor.js"></script>
+</body></html>
